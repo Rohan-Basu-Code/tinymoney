@@ -414,7 +414,7 @@ function Home({ entries, setEntries, products }) {
                     <input
                         type="number"
                         min={0}
-                        step={0.5}
+                        step={0.01}
                         name="price"
                         id="price"
                         disabled={!item}
